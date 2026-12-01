@@ -27,30 +27,3 @@ autoetl/
 ├── .gitignore
 └── README.md
 ```
-
-## Quickstart
-
-```bash
-python -m venv .venv
-# Linux / macOS:
-source .venv/bin/activate
-# Windows PowerShell:
-# .\.venv\Scripts\Activate.ps1
-
-pip install -r requirements.txt
-python main.py
-```
-
-By default (with `MYSQL_URI` and AWS credentials unset), AutoETL reads `sample_logs/server.log`, stores anomalies in `autoetl.db`, and writes daily `.json.gz` summaries into `backups/`.
-
-### CLI Options
-
-```bash
-python main.py --log-path sample_logs/server.log --backup-dir backups
-```
-
-## Running Tests
-
-```bash
-pytest -v
-```
